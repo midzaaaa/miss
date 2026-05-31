@@ -1,0 +1,6 @@
+{
+  "name": "Buket Lily Cia",
+  "description": "Sebuah website lucu dan interaktif berisi buket bunga lily mekar, efek kelopak bunga berjatuhan, surat cinta, musik instrumen melodi, dan berbagai interaksi menyenangkan untuk Cia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
